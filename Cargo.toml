@@ -32,7 +32,7 @@ tree-sitter-python = "0.25"
 tree-sitter-rust = "0.24.2"
 tree-sitter-scala = "0.26"
 tree-sitter-typescript = "0.23.2"
-walkdir = "2"
+walkdir = "3"
 
 [profile.release]
 opt-level = 3
